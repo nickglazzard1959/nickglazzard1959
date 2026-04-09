@@ -1,16 +1,21 @@
-## Hi there 👋
+## About these repositories ...
 
-<!--
-**nickglazzard1959/nickglazzard1959** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The repositories here are personal hobby projects, some of which have been around for decades
+in one form or another, and some of which are quite new (I have more spare time for such things 
+since I retired).
 
-Here are some ideas to get you started:
+They are not intended to be of "commercial quality" nor in anyway to set the world on fire,
+but they may be of interest to some people and may deal with some less usual things. The main
+topics involved are aspects of science, engineering and (large system) retro-computing. 
+Some involve hardware as well as software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Many of the projects are related in that they use each other. For example, projects that
+need to plot graphs use the GPLOT2 graph plotting project software to do so. On the other hand,
+there has also been some limited attempt to keep things somewhat self contained.
+
+In addition to the public repositories, there are several private repos which I hope to
+clean up and make public eventually.
+
+Languages used are Python 3, C, C++ and Fortran-77, along with shell scripts. Supported
+operating systems are Linux, macOS (often) and certain historic mainframe and minicomputer
+operating systems. None of this software is intended to work on Microsoft Windows.
