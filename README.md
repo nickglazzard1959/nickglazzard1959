@@ -16,6 +16,6 @@ there has also been some limited attempt to keep things somewhat self contained.
 In addition to the public repositories, there are several private repos which I hope to
 clean up and make public eventually.
 
-Languages used are Python 3, C, C++ and Fortran-77, along with shell scripts. Supported
+Languages used are Python 3, C, C++, Algol 68 and Fortran-77, along with shell scripts. Supported
 operating systems are Linux, macOS (often) and certain historic mainframe and minicomputer
 operating systems. None of this software is intended to work on Microsoft Windows.
